@@ -37,3 +37,7 @@ De uitvoerbare projectvalidator, het JSON-schema en Android-releasehelpers staan
 `VERSION` is leidend. `turbo-project.json.version` is gegenereerde compatibiliteitsmetadata; CI controleert overeenkomst. Geïnstalleerde Android-versies worden op versionCode met een daadwerkelijk gepubliceerd en gecontroleerd APK vergeleken, niet met een bronbestand of de catalogusversie.
 
 Configuratie, webassets en native APK's hebben verschillende updatepaden. Een gegevensupdate wist geen persoonlijke instellingen. Een wijziging van origin of ondertekening vereist een expliciet migratiepad en een back-up; een bestaande app wordt nooit automatisch verwijderd.
+
+## Wijzigingsverslag per ronde
+
+Houd bij wijzigingen over meerdere projecten één actueel overzicht bij in het betreffende private project: repository, concrete wijziging, geteste codecommit, uitgevoerde controles en wat nog niet is gedaan. Link de PRs en maak verschil tussen code klaar, testbuild geslaagd, ondertekende release, samengevoegd en live geverifieerd. Markeer ontbrekende sleutels, leesrechten en toesteltests expliciet. Vermeld ook welke onderzochte repositories bewust ongewijzigd bleven. Publiceer geen private inventaris of secrets in deze publieke instructierepository.
