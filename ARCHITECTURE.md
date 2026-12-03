@@ -28,3 +28,12 @@ Expliciete opdracht en veiligheid > aantoonbare projectconstraints > centrale ad
 - UI: test werkelijke states en screenshots wanneer browser beschikbaar is; hoogstens drie betekenisvolle verfijningsrondes. Zonder screenshot geen claim van visuele verificatie.
 - Docs/typo: gerichte check. Codegedrag: regressietest. Upload/auth/financiën: input-, negatieve en securitytests. Release: exact artefact, CI, rechten en doelomgeving.
 - Veiligheid, privacy en toestemming prevaleren boven bondige code en optionele designpolish; toets specifieke skill-regels aan dit principe.
+
+
+## Gedeelde uitvoerbare basis
+
+De uitvoerbare projectvalidator, het JSON-schema en Android-releasehelpers staan in `tommyvercettiseh/turbo-repo-launcher`, onder `tools/`, `schemas/` en `.github/actions/`. Deze instructierepository bevat geen kopieën daarvan. Projecten verwijzen naar een vast commit-SHA van de composite action.
+
+`VERSION` is leidend. `turbo-project.json.version` is gegenereerde compatibiliteitsmetadata; CI controleert overeenkomst. Geïnstalleerde Android-versies worden op versionCode met een daadwerkelijk gepubliceerd en gecontroleerd APK vergeleken, niet met een bronbestand of de catalogusversie.
+
+Configuratie, webassets en native APK's hebben verschillende updatepaden. Een gegevensupdate wist geen persoonlijke instellingen. Een wijziging van origin of ondertekening vereist een expliciet migratiepad en een back-up; een bestaande app wordt nooit automatisch verwijderd.
